@@ -36,3 +36,9 @@ This guide is maintained by [Nanicto LLC](https://nanicto.com/), an independent 
 - [Wireless printer connection](https://pages.nanicto.com/printer/connection/wifi/)
 
 Free initial diagnostics are available. Paid basic troubleshooting starts at $99 per job, subject to an approved quote. No hardware-repair or guaranteed-fix claim is made.
+
+## Additional free household resources
+
+- [Printer troubleshooting worksheet (printable web version)](https://pages.nanicto.com/guides/printer-troubleshooting-worksheet/)
+- [Mac and AirPrint compatibility and setup guidance](https://pages.nanicto.com/printer/mac-airprint/)
+- [Home network review worksheet](household-network-review.md), with an expanded [printable web version](https://pages.nanicto.com/guides/home-network-safety-worksheet/).
